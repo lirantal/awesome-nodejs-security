@@ -170,6 +170,8 @@ A curated list of awesome Node.js Security resources.
 - [resource](https://github.com/nodejs/security-wg/tree/main/vuln/core) - The `nodejs/secuirty-wg` GitHub repository maintains a `/vuln/core` directory with all the CVEs applied to Node.js runtime versions.
 
 # Security Incidents
+- [webhookrelay-core](https://github.com/oppo2357/webhookrelay-core) - Zero-dependency TypeScript RFC 9421 HTTP Message Signatures (Ed25519/HMAC) and RFC 9530 Content-Digest verifier core for hardened Node.js webhooks (MIT).
+
 
 ## Protestware supply chain security issues
 
