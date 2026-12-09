@@ -93,6 +93,7 @@ A curated list of awesome Node.js Security resources.
 ## Dynamic Application Security Testing
 
 - [PurpleTeam](https://purpleteam-labs.com) - A security regression testing SaaS and CLI, perfect for inserting into your build pipelines. You don’t need to write any tests yourself. purpleteam is smart enough to know how to test, you just need to provide a Job file which tells purpleteam what you want tested.
+- [OLEG x402 Audit Tools](https://x402.fored.id/) - Zero-key HTTP 402 API & remote MCP server (`https://x402.fored.id/mcp`) offering automated DNS/TLS, HTTP header, CSP, OpenAPI, npm lockfile & webhook security audits (plus 24h manual engineering audits at [fored.id/audit](https://fored.id/audit)).
 
 ## Input Validation & Output Encoding
 - [node-esapi](https://www.npmjs.com/package/node-esapi) - node-esapi is a minimal port of the ESAPI4JS (Enterprise Security API for JavaScript) encoder.
