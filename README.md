@@ -52,6 +52,8 @@ A curated list of awesome Node.js Security resources.
 # Tools
 
 ## Web Framework Hardening
+
+- [FORED.ID Instant Security & Headers Audit](https://fored.id/audit) - Free 10-second live TLS, HTTP security headers (HSTS/CSP/CORS), and SEO scanner for web apps & Node.js APIs, backed by 250+ automated security & npm supply-chain audit endpoints at [x402.fored.id](https://x402.fored.id).
 - [Helmet](https://www.npmjs.com/package/helmet) - Helmet helps you secure your Express apps by setting various HTTP headers.
 - [koa-helmet](https://www.npmjs.com/package/koa-helmet) - koa-helmet helps you secure your Koa apps by setting various HTTP headers.
 - [blankie](https://github.com/nlf/blankie) - CSP plugin for [hapi](https://github.com/hapijs/hapi).
