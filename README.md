@@ -53,7 +53,6 @@ A curated list of awesome Node.js Security resources.
 
 ## Web Framework Hardening
 
-- [FORED.ID Instant Security & Headers Audit](https://fored.id/audit) - Free 10-second live TLS, HTTP security headers (HSTS/CSP/CORS), and SEO scanner for web apps & Node.js APIs, backed by 250+ automated security & npm supply-chain audit endpoints at [x402.fored.id](https://x402.fored.id).
 - [Helmet](https://www.npmjs.com/package/helmet) - Helmet helps you secure your Express apps by setting various HTTP headers.
 - [koa-helmet](https://www.npmjs.com/package/koa-helmet) - koa-helmet helps you secure your Koa apps by setting various HTTP headers.
 - [blankie](https://github.com/nlf/blankie) - CSP plugin for [hapi](https://github.com/hapijs/hapi).
@@ -61,6 +60,7 @@ A curated list of awesome Node.js Security resources.
 - [nis2-express-middleware](https://github.com/nis2shield/express-nis2-middleware) - Comprehensive Express.js middleware for EU NIS2 compliance (logging, active defense, and secure defaults).
 - [nuxt-security](https://github.com/Baroshem/nuxt-security) - 🛡 Security Module for Nuxt based on OWASP Top 10 and Helmet.
 - [reporting-api](https://github.com/wille/reporting-api) - Express middleware to collect CSP, COOP/COEP, Permissions-Policy, NEL, crash and deprecation reports (Reporting API v0/v1 and legacy report-uri).
+- [FORED.ID Instant Security & Headers Audit](https://fored.id/audit) - Free live scanner for TLS, HTTP security headers (HSTS/CSP/CORS), and hardening configuration of web apps and Node.js APIs.
 
 ## GitHub Actions and CI/CD Security
 - [New dependencies advisor](https://github.com/marketplace/actions/new-dependencies-advisor) - GitHub Action adding comments to pull requests with package health information about newly added npm dependencies.
