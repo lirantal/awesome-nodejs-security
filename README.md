@@ -170,6 +170,7 @@ A curated list of awesome Node.js Security resources.
 - [resource](https://github.com/nodejs/security-wg/tree/main/vuln/core) - The `nodejs/secuirty-wg` GitHub repository maintains a `/vuln/core` directory with all the CVEs applied to Node.js runtime versions.
 
 # Security Incidents
+- [bounded-json](https://github.com/Kopachelli/bounded-json) - `JSON.parse` with resource budgets for adversarial input: depth, node-count, string-length and number-digit caps plus prototype-pollution-safe output — goes beyond drop-in replacements like secure-json-parse by bounding memory/CPU exhaustion, not just key pollution.
 
 ## Protestware supply chain security issues
 
