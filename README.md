@@ -93,6 +93,7 @@ A curated list of awesome Node.js Security resources.
 ## Dynamic Application Security Testing
 
 - [PurpleTeam](https://purpleteam-labs.com) - A security regression testing SaaS and CLI, perfect for inserting into your build pipelines. You don’t need to write any tests yourself. purpleteam is smart enough to know how to test, you just need to provide a Job file which tells purpleteam what you want tested.
+- [@hailbytes/security-headers](https://github.com/HailBytes/security-headers) - Library and CLI that fetches a URL and grades its HTTP security headers (HSTS, CSP, framing, cookies and more) from A+ to F with remediation steps, and can fail a CI job below a set grade.
 
 ## Input Validation & Output Encoding
 - [node-esapi](https://www.npmjs.com/package/node-esapi) - node-esapi is a minimal port of the ESAPI4JS (Enterprise Security API for JavaScript) encoder.
