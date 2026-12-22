@@ -89,6 +89,7 @@ A curated list of awesome Node.js Security resources.
 - [GuardDog](https://github.com/DataDog/guarddog) - GuardDog is a CLI tool to Identify malicious PyPI and npm packages
 - [repolyze](https://github.com/lirantal/repolyze) - Analyze a git source code repository for health signals and project vitals
 - [eslint-plugin-node-security](https://github.com/ofri-peretz/eslint/tree/main/packages/eslint-plugin-node-security) - ESLint rules for the Node.js core APIs (fs, child_process, vm, path, Buffer) that catch command injection, path traversal and code execution patterns, with a CWE reference on every report.
+- [sovereign-repo-guardrails](https://github.com/ShatteredSovereign/sovereign-repo-guardrails) - Command-line checks for JavaScript and TypeScript repositories with no runtime dependencies: a credential-shaped secret scan of git-tracked or staged files with SARIF output, a dependency audit, a list of unused exports, and a ratchet that fails when code-smell counts go up.
 
 ## Dynamic Application Security Testing
 
