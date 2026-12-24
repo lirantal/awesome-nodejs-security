@@ -90,6 +90,7 @@ A curated list of awesome Node.js Security resources.
 - [repolyze](https://github.com/lirantal/repolyze) - Analyze a git source code repository for health signals and project vitals
 - [eslint-plugin-node-security](https://github.com/ofri-peretz/eslint/tree/main/packages/eslint-plugin-node-security) - ESLint rules for the Node.js core APIs (fs, child_process, vm, path, Buffer) that catch command injection, path traversal and code execution patterns, with a CWE reference on every report.
 - [eslint-plugin-ai-guard](https://github.com/ai-guard-dev/eslint-plugin-ai-guard) - ESLint plugin and CLI for security issues common in AI-generated code, such as hardcoded and client-exposed secrets, SQL built from strings, dynamic `eval`, routes without auth middleware and permissive CORS, with SARIF output for GitHub Code Scanning and a check for hallucinated or typosquatted npm packages.
+- [Frame](https://github.com/lambdasec/frame) - Open source SAST that follows attacker data across files in JavaScript and TypeScript (Express, Koa, Fastify, NestJS, Next.js and more) and checks each finding with a solver. Also reads npm, Yarn and pnpm lockfiles, matches them against OSV advisories and ranks each advisory by whether attacker data reaches the vulnerable function.
 
 ## Dynamic Application Security Testing
 
@@ -137,6 +138,7 @@ A curated list of awesome Node.js Security resources.
 - [releaserun](https://github.com/Releaserun/releaserun-cli) - Scan project dependencies for end-of-life runtimes, known CVEs, and version health grades across 300+ products.
 - [CVE PoC Search](https://labs.jamessawyer.co.uk/cves/) - Search public GitHub proof-of-concept repositories by CVE identifier.
 - [cve-lite-cli](https://github.com/OWASP/cve-lite-cli) - OWASP Lab Project that scans npm, pnpm, Yarn, and Bun lockfiles locally against the OSV database, classifies findings as direct or transitive, and generates copy-and-run upgrade commands.
+- [Monogrove](https://github.com/howells/monogrove) - Finds outdated and vulnerable npm packages across all the projects on your Mac and runs reviewed updates.
 
 ## Security Hardening
 - [hijagger](https://github.com/firefart/hijagger) - Checks all maintainers of all npm and PyPI packages for hijackable packages through domain re-registration.
@@ -164,6 +166,7 @@ A curated list of awesome Node.js Security resources.
 - [@w-r-l/verify](https://www.npmjs.com/package/@w-r-l/verify) - Verify cryptographic integrity of WACZ web archive bundles. Checks Ed25519 signatures and RFC 3161 timestamps.
 - [pompelmi](https://github.com/pompelmi/pompelmi) - Local-first file upload scanning for Node.js to inspect untrusted files before storage.
 - [verifyfetch](https://github.com/hamzaydia/verifyfetch) - SRI-based integrity verification and resumable downloads for large files. Protects against CDN compromise and supply chain attacks in the browser.
+- [kruptein](https://github.com/jas-/kruptein) - Authenticated encryption (AES-GCM, ChaCha20-Poly1305) with Argon2id, scrypt or PBKDF2 key derivation that rejects weak ciphers and hashes.
 
 # Data Sources
 
