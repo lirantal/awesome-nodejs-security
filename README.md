@@ -168,6 +168,7 @@ A curated list of awesome Node.js Security resources.
 - [pompelmi](https://github.com/pompelmi/pompelmi) - Local-first file upload scanning for Node.js to inspect untrusted files before storage.
 - [verifyfetch](https://github.com/hamzaydia/verifyfetch) - SRI-based integrity verification and resumable downloads for large files. Protects against CDN compromise and supply chain attacks in the browser.
 - [kruptein](https://github.com/jas-/kruptein) - Authenticated encryption (AES-GCM, ChaCha20-Poly1305) with Argon2id, scrypt or PBKDF2 key derivation that rejects weak ciphers and hashes.
+- [blobguard](https://github.com/szwedzik/blobguard) - Zero-dependency file upload validation that rejects zip bombs, pixel floods, SVG XSS and active PDF content before files are processed.
 
 # Data Sources
 
