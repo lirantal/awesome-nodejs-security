@@ -92,6 +92,7 @@ A curated list of awesome Node.js Security resources.
 - [eslint-plugin-ai-guard](https://github.com/ai-guard-dev/eslint-plugin-ai-guard) - ESLint plugin and CLI for security issues common in AI-generated code, such as hardcoded and client-exposed secrets, SQL built from strings, dynamic `eval`, routes without auth middleware and permissive CORS, with SARIF output for GitHub Code Scanning and a check for hallucinated or typosquatted npm packages.
 - [Frame](https://github.com/lambdasec/frame) - Open source SAST that follows attacker data across files in JavaScript and TypeScript (Express, Koa, Fastify, NestJS, Next.js and more) and checks each finding with a solver. Also reads npm, Yarn and pnpm lockfiles, matches them against OSV advisories and ranks each advisory by whether attacker data reaches the vulnerable function.
 - [Sighthound](https://github.com/Corgea/Sighthound) - Open source SAST built on tree-sitter that scans JavaScript and TypeScript, including JSX, Vue and Svelte files, with pattern matching and taint-flow analysis, and writes SARIF for GitHub Code Scanning.
+- [privacy-scan](https://github.com/wyz-prog/qq-bridge-toolkit/tree/main/packages/privacy-scan) - Zero-config CLI that scans tracked files for your own personal data (username, home directory, group numbers, credential-shaped strings) before they reach a remote.
 
 ## Dynamic Application Security Testing
 
