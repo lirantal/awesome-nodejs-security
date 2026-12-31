@@ -96,7 +96,7 @@ A curated list of awesome Node.js Security resources.
 ## Dynamic Application Security Testing
 
 - [PurpleTeam](https://purpleteam-labs.com) - A security regression testing SaaS and CLI, perfect for inserting into your build pipelines. You don’t need to write any tests yourself. purpleteam is smart enough to know how to test, you just need to provide a Job file which tells purpleteam what you want tested.
-- [Rootscan](https://rootscan.ai/how-it-works/) - AI pentest tool for websites and web apps, with a free public scan and paid pentests priced per pentest.
+- [Rootscan](https://rootscan.ai/free-scan?utm_source=github&utm_medium=awesome-list&utm_campaign=awesome-nodejs-security) - AI pentest tool for websites and web apps, with a free public scan and paid pentests priced per pentest.
 
 ## Input Validation & Output Encoding
 - [node-esapi](https://www.npmjs.com/package/node-esapi) - node-esapi is a minimal port of the ESAPI4JS (Enterprise Security API for JavaScript) encoder.
